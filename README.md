@@ -1,6 +1,6 @@
 ## Hi, I'm Louis 👋
 
-I'm a researcher working at the intersection of [LLMs](https://schiekiera.github.io//publications/?tag=llm), and [Cognitive Science](https://schiekiera.github.io//publications/?tag=psycholinguistics).
+I'm a researcher working at the intersection of [Cognitive Science](https://schiekiera.github.io//publications/?tag=psycholinguistics) and [Machine Learning](https://schiekiera.github.io//publications/?tag=llm).
 
 - **Job:** Researcher, [Computational Modeling Lab, HU Berlin](https://www.psychology.hu-berlin.de/en/prof/emmy/kompmod/kompmod)
 - **Education:** Third-year PhD candidate, [FU Berlin](https://www.ewi-psy.fu-berlin.de/en/psychologie/arbeitsbereiche/klinisch_psychologische_intervention/mitarbeiter/lschiekiera/index.html)
