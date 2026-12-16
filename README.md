@@ -1,10 +1,9 @@
 ## Hi, I'm Louis 👋
 
-I'm a researcher working at the intersection of [Cognitive Science](https://schiekiera.github.io//publications/?tag=psycholinguistics) and [Machine Learning](https://schiekiera.github.io//publications/?tag=llm).
+I'm a researcher working at the intersection of [Cognitive Science](https://schiekiera.github.io//publications/?tag=cognitive_science) and [Machine Learning](https://schiekiera.github.io//publications/?tag=machine_learning).
 
-- **Job:** Researcher, [Computational Modeling Lab, HU Berlin](https://www.psychology.hu-berlin.de/en/prof/emmy/kompmod/kompmod)
-- **Education:** Third-year PhD candidate, [FU Berlin](https://www.ewi-psy.fu-berlin.de/en/psychologie/arbeitsbereiche/klinisch_psychologische_intervention/mitarbeiter/lschiekiera/index.html)
-- **Supervisor:** [Prof. Dr. Fritz Günther](https://sites.google.com/site/fritzgntr/home)
+- **Job:** Fourth-year PhD candidate, [Computational Modeling Lab, HU Berlin](https://www.psychology.hu-berlin.de/en/prof/emmy/kompmod/kompmod)
+- **Supervisor:** [Prof. Dr. Fritz Günther](https://fritzguenther.de)
 
 Check out my homepage at [schiekiera.github.io](https://schiekiera.github.io/) or drop me a [mail](mailto:louis.schiekiera@hu-berlin.de).
 
